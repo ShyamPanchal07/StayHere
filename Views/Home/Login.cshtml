@@ -1,0 +1,62 @@
+﻿
+@{
+    ViewBag.Title = "Login";
+    Layout = "~/Views/_LayoutPage1.cshtml";
+}
+
+<div class="lcontainer">
+
+
+    <div class="slider"></div>
+    <div class="btn">
+        <button class="login">Login</button>
+        <button class="signup">Signup</button>
+    </div>
+
+
+    <div class="form-section">
+
+
+        <div class="login-box">
+            <input type="email"
+                   class="email ele"
+                   placeholder="stayhere@email.com"
+                   autofocus>
+            <input type="password"
+                   class="password ele"
+                   placeholder="password">
+
+
+            <button class="clkbtn" onclick="alert('--> Our Hotel Will Contact You Through The Email <--')">
+                @Html.ActionLink("Login", "Index", "Home")
+                        
+                    </button>
+
+        </div>
+
+
+        <div class="signup-box">
+            <input type="text"
+                   class="name ele"
+                   placeholder="Enter your name"
+                   autofocus>
+            <input type="email"
+                   class="email ele"
+                   placeholder="stayhere@email.com">
+            <input type="password"
+                   class="password ele"
+                   placeholder="password">
+            <input type="password"
+                   class="password ele"
+                   placeholder="Confirm password">
+            
+            <button class="clkbtn" onclick="alert('---You have successfully signup---')">
+                @Html.ActionLink("Sign Up", "Login", "Home")
+            </button>
+            
+        </div>
+    </div>
+
+</div>
+<script src="~/js/index.js"></script>
+

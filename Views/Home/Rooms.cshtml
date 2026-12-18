@@ -1,0 +1,107 @@
+﻿
+@{
+    ViewBag.Title = "Rooms";
+    Layout = "~/Views/_LayoutPage1.cshtml";
+}
+
+<div class="content">
+    <div class="wrap">
+        <!----start-image-gallery----->
+        <div class="gallerys">
+            <div class="projects-bottom-paination">
+                <ul>
+                    <li>@Html.ActionLink("Deluxe", "Rooms", "Home", new { @class = "active" })</li>
+                    <li>@Html.ActionLink("Double Delux", "Rooms2", "Home", new { @class = "a" })</li>
+                    <li>@Html.ActionLink("Family", "Rooms3", "Home", new { @class = "a" })</li>
+
+                    <!--   <li class="active"><a href="rooms.html">Deluxe</a></li>
+       <li><a href="rooms2.html">Double Deluxe</a></li>
+       <li><a href="rooms3.html">Family</a></li>-->
+                </ul>
+            </div>
+            <h3>Deluxe Rooms</h3>
+            <div class="gallery-grids">
+                <div class="gallery-grid">
+                    <a href="~/images/slider1.jpg"><img src="~/images/slider1.jpg" alt="" width=600px height=230px></a>
+                    <h3>Enjoy our facility..</h3>
+                    <p>₹1500/night</p>
+                    <div class="price">
+                        <ul>
+                            <li><a onclick="alert('👉To Book Room Please Login First👈')" @Html.ActionLink("Book", "Login", "Home")</a></li>
+                        </ul>
+                    </div>
+
+
+
+
+                </div>
+                <div class="gallery-grid grid2">
+                    <a href="~/images/slider3.jpg"><img src="~/images/slider3.jpg" alt="" width=600px height=230px></a>
+                    <h3>Enjoy our facility..</h3>
+                    <p>₹2250/night</p>
+                    <div class="price">
+                        <ul>
+                            <li><a onclick="alert('👉To Book Room Please Login First👈')" @Html.ActionLink("Book", "Login", "Home")</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <div class="gallery-grid">
+                    <a href="~/images/slider2.png"><img src="~/images/slider2.png" alt="" width=600px height=230px></a>
+                    <h3>Enjoy our facility..</h3>
+                    <p>₹3200/night</p>
+                    <div class="price">
+                        <ul>
+                            <li><a onclick="alert('👉To Book Room Please Login First👈')" @Html.ActionLink("Book", "Login", "Home")</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <div class="clear"> </div>
+            </div>
+            <div class="clear"> </div>
+            <div class="gallery-grids">
+                <div class="gallery-grid">
+                    <a href="~/images/room(1).jpg"><img src="~/images/room(1).jpg" alt="" width=600px height=230px></a>
+                    <h3>Enjoy our facility..</h3>
+                    <p>₹3000/night</p>
+                    <div class="price">
+                        <ul>
+                            <li><a onclick="alert('👉To Book Room Please Login First👈')" @Html.ActionLink("Book", "Login", "Home")</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+                <div class="gallery-grid grid2">
+                    <a href="~/images/slider2.jpg"><img src="~/images/slider2.jpg" alt="" width=550px height=230px></a>
+                    <h3>Enjoy our facility..</h3>
+                    <p>₹2500/night</p>
+                    <div class="price">
+                        <ul>
+                            <li><a onclick="alert('👉To Book Room Please Login First👈')" @Html.ActionLink("Book", "Login", "Home")</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+                <div class="gallery-grid">
+                    <a href="~/images/room(1.2).jpg"><img src="~/images/room(1.2).jpg" alt="" width=600px height=230px></a>
+                    <h3>Enjoy our facility..</h3>
+                    <p>₹2500/night</p>
+                    <div class="price">
+                        <ul>
+                            <li><a onclick="alert('👉To Book Room Please Login First👈')" @Html.ActionLink("Book", "Login", "Home")</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <div class="clear"> </div>
+
+        </div>
+        <!----start-image-gallery----->
+    </div>
+    </div>

@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/css/style.css" rel="stylesheet" />
+    <link href="~/css/responsiveslides.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+</head>
+<body>
+    <div class="header">
+        <div class="wrap">
+            <div class="header-top">
+                <div class="logo">
+                    <a href="index.html"><img src="~/images/logo2.png" title="logo" /></a>
+                </div>
+
+                <div class="contact-info">
+                    <p class="phone">Call us : <a href="#">980XXXXXXX</a></p>
+                    <p class="gpa">Gpa : <a href="#">view map</a></p>
+
+
+
+                </div>
+                <div class="clear"> </div>
+            </div>
+        </div>
+        <div class="header-top-nav">
+            <div class="wrap">
+                <ul>
+                    <li>@Html.ActionLink("home", "Index", "Home", new { @class = "a" })</li>
+                    <li>@Html.ActionLink("rooms", "Rooms", "Home", new { @class = "a" })</li>
+                    <li>@Html.ActionLink("Amenities", "Amenities", "Home", new { @class = "a" })</li>
+                    <li>@Html.ActionLink("services", "Services", "Home", new { @class = "a" })</li>
+                    <li>@Html.ActionLink("about", "About", "Home", new { @class = "a" })</li>
+                    <li>@Html.ActionLink("contact", "Contact", "Home", new { @class = "a" })</li>
+
+
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="clear"> </div>
+    <div>
+        @RenderBody()
+    </div>
+    <div class="clear"> </div>
+    <div class="boxs">
+        <div class="wrap">
+            <div class="box">
+
+            </div>
+            <div class="box center-box">
+                <ul>
+                    <li>Leave a Feedback</li>
+                    <li>Reviews and Ratings</li>
+                    <li>FAQs</li>
+                    <li>Packages</li>
+
+
+                </ul>
+
+            </div>
+
+            <div class="clear"> </div>
+        </div>
+        <!---start-box---->
+    </div>
+    <!---start-copy-Right----->
+    <div class="copy-tight">
+        <p><a href="#">This Website is for Demo Purpose..</a></p>
+    </div>
+
+
+</body>
+
+</html>
